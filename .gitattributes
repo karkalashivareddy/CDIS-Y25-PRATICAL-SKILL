@@ -1,0 +1,6 @@
+# Binary assets should never be normalized or diffed as text.
+*.pdf binary
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
