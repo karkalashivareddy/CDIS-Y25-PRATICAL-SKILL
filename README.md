@@ -9,36 +9,16 @@
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Course-Cloud%20Infrastructure%20%26%20Services-0A66C2" alt="Course"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Program-B.Tech%20CSE-1F6FEB" alt="Program"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Trimester-5-2EA043" alt="Trimester"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-11-2EA043" alt="Records"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-138-2EA043" alt="Pages"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-180-2EA043" alt="Screenshots"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-12-2EA043" alt="Records"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-150-2EA043" alt="Pages"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-196-2EA043" alt="Screenshots"></a>
   <a href="#github-repository-dashboard"><img src="https://img.shields.io/badge/Branch-main-2EA043" alt="Branch"></a>
 </p>
 
-**Verified, screenshot-backed AWS lab records for B.Tech Cloud Infrastructure and Services (25CS2206E).**<br>
-This repository is the submission archive and GitHub-facing dashboard for four Practical experiments and seven Skill experiments completed in Trimester 5. Every record is a self-contained PDF prepared in the prescribed institutional format, with an aim, theory, numbered procedure, result and captioned console evidence where screenshots were supplied.
+**Verified, screenshot-backed AWS lab records for B.Tech Cloud Infrastructure and Services (25CS2206E).**  
+This repository is the submission archive and GitHub-facing dashboard for four Practical experiments and eight Skill experiments completed in Trimester 5. Every record is a self-contained PDF prepared in the prescribed institutional format, with an aim, theory, numbered procedure, result and captioned console evidence where screenshots were supplied.
 
-> **Repository note:** the directory name retains the original `PRATICAL` spelling so that existing clone URLs and submission links remain valid. The documentation uses the correct spelling, “Practical”.
-
----
-
-## Contents
-
-- [At a glance](#at-a-glance)
-- [Overview](#overview)
-- [Learning outcomes](#learning-outcomes)
-- [Quick start](#quick-start)
-- [Repository structure](#repository-structure)
-- [Experiment matrix](#experiment-matrix)
-- [Record details](#record-details)
-- [Evidence and verification policy](#evidence-and-verification-policy)
-- [Known issues and verification notes](#known-issues-and-verification-notes)
-- [Security and privacy](#security-and-privacy)
-- [Troubleshooting large PDF previews](#troubleshooting-large-pdf-previews)
-- [Maintenance checklist](#maintenance-checklist)
-- [GitHub repository dashboard](#github-repository-dashboard)
-- [Toolchain](#toolchain)
-- [Author](#author)
+> **Repository note:** the directory name retains the original `PRATICAL` spelling so that existing clone URLs and submission links remain valid. The documentation uses the correct spelling, "Practical".
 
 ---
 
@@ -46,10 +26,10 @@ This repository is the submission archive and GitHub-facing dashboard for four P
 
 | Metric | Value |
 | :--- | :--- |
-| Published records | **11** (4 Practical, 7 Skill) |
-| Total PDF pages | **138** |
-| Captioned screenshots | **180** |
-| Approximate repository size | **39.4 MiB** |
+| Published records | **12** (4 Practical, 8 Skill) |
+| Total PDF pages | **150** |
+| Captioned screenshots | **196** |
+| Approximate repository size | **47.2 MiB** |
 | Default branch | `main` |
 | Documentation language | Markdown + PDF |
 | Evidence standard | Real AWS console captures only; embedded in PDFs |
@@ -81,15 +61,35 @@ Every PDF follows the same layout: institutional cover, `CDIS - Y25` running hea
 
 ---
 
+## Contents
+
+- [At a glance](#at-a-glance)
+- [Overview](#overview)
+- [Learning outcomes](#learning-outcomes)
+- [Quick start](#quick-start)
+- [Repository structure](#repository-structure)
+- [Experiment matrix](#experiment-matrix)
+- [Record details](#record-details)
+- [Evidence and verification policy](#evidence-and-verification-policy)
+- [Known issues and verification notes](#known-issues-and-verification-notes)
+- [Security and privacy](#security-and-privacy)
+- [Troubleshooting large PDF previews](#troubleshooting-large-pdf-previews)
+- [Maintenance checklist](#maintenance-checklist)
+- [GitHub repository dashboard](#github-repository-dashboard)
+- [Toolchain](#toolchain)
+- [Author](#author)
+
+---
+
 ## Learning outcomes
 
-Across the eleven records, the following AWS capabilities are demonstrated:
+Across the twelve records, the following AWS capabilities are demonstrated:
 
 - **Identity and access:** IAM users, programmatic access, basic execution roles, role attachment and zero-spend billing alerts.
 - **Compute:** EC2 launch, Amazon Linux and Ubuntu instances, user data, key pairs, security groups, Instance Connect and instance state control.
 - **Storage:** S3 bucket creation, global namespace uniqueness, versioning, object restore, lifecycle rules and S3 Glacier transition.
 - **Images and recovery:** custom AMI creation, launch from a custom AMI and cross-Region copy verification.
-- **Serverless:** Python Lambda functions, S3 `ObjectCreated` triggers, SQS event-source mapping and JSON test events.
+- **Serverless:** Python Lambda functions, S3 `ObjectCreated` triggers, SQS event-source mapping and JSON test events; Lambda with DLQ configuration.
 - **Monitoring:** CloudWatch Logs, log groups, log streams and invocation output verification.
 - **Automation:** AWS CLI v2 configuration, `describe-instances`, `stop-instances`, `start-instances`, `terminate-instances` and STS identity checks.
 - **Documentation discipline:** consistent page layout, captioned evidence, Region/resource verification and explicit caveats where evidence is incomplete.
@@ -153,7 +153,9 @@ CDIS-Y25-PRATICAL-SKILL/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
 │   ├── Skill-6/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
-│   └── Skill-7/
+│   ├── Skill-7/
+│   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   └── Skill-8/
 │       └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
 ├── .gitattributes                       # marks PDF/GIF assets as binary
 ├── .gitignore
@@ -166,7 +168,7 @@ Only final PDFs and the README banner are tracked. Screenshot originals, source 
 
 ## Experiment matrix
 
-Counts are measured from the final PDFs. “Figures” means captioned `Fig N:` entries; cover/decorative images are excluded.
+Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entries; cover/decorative images are excluded.
 
 ### Practicals
 
@@ -190,8 +192,9 @@ Counts are measured from the final PDFs. “Figures” means captioned `Fig N:` 
 | 5 | EC2 instance state control from the AWS CLI | CLI, EC2, IAM, STS | 14 | 18 | Setup/auth screenshots; commands in text | [Skill 5](Skill/Skill-5/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 6 | AMI creation, cross-Region copy and Region verification | EC2, AMI/EBS | 12 | 14 | Captioned screenshots; caveat documented | [Skill 6](Skill/Skill-6/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 7 | S3 upload triggering Python Lambda with CloudWatch verification | S3, Lambda, CloudWatch Logs | 13 | 16 | Real gallery screenshots | [Skill 7](Skill/Skill-7/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 8 | SQS triggered Lambda with Dead-Letter Queue | S3, Lambda, SQS, CloudWatch Logs, IAM | 12 | 16 | Real gallery screenshots | [Skill 8](Skill/Skill-8/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
-**Totals:** 11 records · 138 pages · 180 captioned screenshots. The tracked 10 records account for 125 pages and 164 captions; Skill 7 adds 13 pages and 16 captions.
+**Totals:** 12 records · 150 pages · 196 captioned screenshots. The tracked 11 records account for 138 pages and 180 captions; Skill 8 adds 12 pages and 16 captions.
 
 ---
 
@@ -203,7 +206,7 @@ Created and verified an AWS Free Tier account for provisioning cloud resources. 
 
 ### Practical 2 — MFA, Linux instance and S3
 
-Enabled passkey MFA for the root account using Google Password Manager on 12 November 2026. Launched the Amazon Linux 2023 `t3.micro` instance `i-02a5f5fe0ebec9742` from AMI `ami-04005916a1c241ff5` in `eu-north-1b`, connected through EC2 Instance Connect, ran basic Linux commands and terminated it. Created `shiva-s3-bucket-741973715162-eu-north-1-an` with five object extensions (`.pdf`, `.txt`, `.jpg`, `.csv`, `.docx`) and a second bucket `shiva-s3-bucket1-741973715162-eu-north-1-an` to verify global name uniqueness. The second bucket’s Block Public Access settings were left unchecked during the naming test; the bucket was empty and was not used for submission evidence.
+Enabled passkey MFA for the root account using Google Password Manager on 12 November 2026. Launched the Amazon Linux 2023 `t3.micro` instance `i-02a5f5fe0ebec9742` from AMI `ami-04005916a1c241ff5` in `eu-north-1b`, connected through EC2 Instance Connect, ran basic Linux commands and terminated it. Created `shiva-s3-bucket-741973715162-eu-north-1-an` with five object extensions (`.pdf`, `.txt`, `.jpg`, `.csv`, `.docx`) and a second bucket `shiva-s3-bucket1-741973715162-eu-north-1-an` to verify global name uniqueness. The second bucket's Block Public Access settings were left unchecked during the naming test; the bucket was empty and was not used for submission evidence.
 
 ### Practical 3 — Custom AMI and AWS CLI
 
@@ -221,7 +224,7 @@ Created IAM users `Shiva` and `New` with programmatic access. `AdministratorAcce
 
 ### Skill 2 — Ubuntu EC2 instance with Nginx user data
 
-Launched `ubuntu-nginx-server` (`i-0651a03b837221600`, public IP `54.80.112.210`) from Ubuntu Server 26.04 LTS on `t3.micro` in `us-east-1d`, installed Nginx manually, and verified `Welcome to nginx!`. Launched a second instance `ubuntu2` (`i-06379deb2e2f9189b`, public IP `34.238.163.108`) with a first-boot user-data script that installed and started Nginx. The first `systemctl enable nginx` attempt reported that the unit did not exist; the retry synchronized with the SysV service script. The record also compares Nginx paths with Apache’s `/etc/httpd/conf/httpd.conf`.
+Launched `ubuntu-nginx-server` (`i-0651a03b837221600`, public IP `54.80.112.210`) from Ubuntu Server 26.04 LTS on `t3.micro` in `us-east-1d`, installed Nginx manually, and verified `Welcome to nginx!`. Launched a second instance `ubuntu2` (`i-06379deb2e2f9189b`, public IP `34.238.163.108`) with a first-boot user-data script that installed and started Nginx. The first `systemctl enable nginx` attempt reported that the unit did not exist; the retry synchronized with the SysV service script. The record also compares Nginx paths with Apache's `/etc/httpd/conf/httpd.conf`.
 
 ### Skill 3 — Nginx user-data reference
 
@@ -242,6 +245,10 @@ Created the Apache web server `MYweb` (`i-0efae0cc7751f3952`) in `ap-south-1`, v
 ### Skill 7 — S3-triggered Lambda with CloudWatch verification
 
 Created the general-purpose bucket `student-s3-lambda-upload-bucket` in `ap-south-1` and deployed the Python function `S3ObjectDetails` with runtime `Python 3.15`. Added an S3 trigger for `All object create events`, verified `Triggers (1)`, uploaded `Project Abstract Submission Form - VERIFICATION.txt`, and confirmed the log group `/aws/lambda/S3ObjectDetails` recorded the bucket name, object name and size `1726 bytes`. The 16 captioned figures use real gallery screenshots from the execution; no generated or synthetic screenshots were used.
+
+### Skill 8 — SQS triggered Lambda with DLQ
+
+Created the general-purpose bucket `student-s3-lambda-upload-bucket` in `ap-south-1` and deployed the Python function `SQSProcessor` with runtime `Python 3.12`. Added an S3-triggered SQS queue `MainQueue` with DeadLetterQueue `DeadLetterQueue` and maximum receives set to 3. Wrote handler code that raises `Exception("Intentional failure for testing DLQ")` when the message body equals `FAIL`. Added MainQueue as a Lambda trigger with batch size 1, sent two messages (`HELLO` and `FAIL`) to MainQueue, waited for Lambda to process and retry, confirmed that after 3 retries the `FAIL` message was moved to DeadLetterQueue, and verified the message body is `FAIL` in the DLQ. The 16 captioned figures use real gallery screenshots from the execution; no generated or synthetic screenshots were used.
 
 ---
 
@@ -271,7 +278,7 @@ python -m pip install pymupdf
 python -c "import pathlib,re,pymupdf; fs=sorted([*pathlib.Path('.').glob('Practical/*/*.pdf'),*pathlib.Path('.').glob('Skill/*/*.pdf')]); rows=[(str(p),len(d:=pymupdf.open(p)),sum(len(re.findall(r'(?im)^\s*fig(?:ure)?\.?\s*\d+',q.get_text())) for q in d)) for p in fs]; [print(*r) for r in rows]; print('TOTAL',len(rows),sum(r[1] for r in rows),sum(r[2] for r in rows))"
 ```
 
-Expected total after this update: `TOTAL 11 138 180`.
+Expected total after this update: `TOTAL 12 150 196`.
 
 Scan tracked text for credential-shaped strings:
 
@@ -302,6 +309,7 @@ These notes are documented rather than hidden, so the archive remains honest abo
 - **Skill 5:** the 18 captions cover installation and IAM authentication; instance-state commands are supplied as a command reference.
 - **Skill 2:** the first `systemctl enable nginx` attempt failed because the unit did not exist; the retry succeeded through the SysV script.
 - **Practical 2:** the second bucket used for the global-name check had Block Public Access unchecked during that temporary test and was left empty.
+- **Skill 8:** The Lambda code raises an intentional exception when the message body is `FAIL`; after 3 retries configured for MainQueue the message is moved to DeadLetterQueue. This is the only Skill record where the `Fig N:` captions are numbered across the output section only (pages 5–12), while the theory section has no numbered figures.
 
 ---
 
@@ -319,13 +327,13 @@ This repository is public and contains academic evidence from a personal AWS lab
 
 ## Troubleshooting large PDF previews
 
-GitHub’s inline PDF preview can fail on large files. The largest records are Skill 7 (~7.7 MiB), Practical 4 (~5.5 MiB), Skill 1 (~5.1 MiB), Practical 3 (~4.8 MiB), Practical 2 (~4.7 MiB) and Skill 2 (~4.2 MiB).
+GitHub's inline PDF preview can fail on large files. The largest records are Skill 8 (~7.7 MiB), Skill 7 (~7.7 MiB), Practical 4 (~5.5 MiB), Skill 1 (~5.1 MiB), Practical 3 (~4.8 MiB), Practical 2 (~4.7 MiB) and Skill 2 (~4.2 MiB).
 
-Use **Download raw file** in GitHub’s PDF viewer, or download directly:
+Use **Download raw file** in GitHub's PDF viewer, or download directly:
 
 ```bash
 curl -L --fail --output record.pdf \
-  "https://raw.githubusercontent.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL/main/Skill/Skill-7/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf"
+  "https://raw.githubusercontent.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL/main/Skill/Skill-8/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf"
 ```
 
 Replace the path in the URL with the record you need.
@@ -391,7 +399,7 @@ gh repo edit karkalashivareddy/CDIS-Y25-PRATICAL-SKILL \
 | AWS access | Root account with MFA; IAM user for programmatic access | Console work and AWS CLI configuration |
 | AWS Regions used | `ap-south-1`, `eu-north-1`, `us-east-1` | Mumbai, Stockholm and N. Virginia lab work |
 | AWS CLI | Version 2; `aws-cli/2.42.1` recorded in Skill 5 | CLI part of Practical 3 and all Skill 5 commands |
-| Lambda runtimes recorded | Python 3.12 (Practical 4), Python 3.15 (Skill 7) | Serverless handler execution |
+| Lambda runtimes recorded | Python 3.12 (Practical 4, Skill 5, Skill 8), Python 3.15 (Skill 7) | Serverless handler execution |
 | Source control | Git and GitHub, `main` branch | Version history and submission |
 | GitHub CLI | `gh` 2.97.0 | Repository description, topics and metadata checks |
 | Editor | Visual Studio Code | README and script editing |
