@@ -29,12 +29,12 @@ This repository is the submission archive and GitHub-facing dashboard for four P
 | Published records | **13** (4 Practical, 9 Skill) |
 | Total PDF pages | **160** |
 | Captioned screenshots | **208** |
-| Approximate repository size | **58.7 MiB** |
+| Approximate repository size | **55.2 MiB** |
 | Default branch | `main` |
 | Documentation language | Markdown + PDF |
 | Evidence standard | Real AWS console captures only; embedded in PDFs |
 | Identity consistency | `KARKALA SHIVA REDDY` / `2520030105` on every cover |
-| Verification status | PDFs parse cleanly; Skill 8/9 screenshots repositioned with page and image bounds preserved |
+| Verification status | PDFs parse cleanly; Skill 8/9 screenshots use browser-compatible JPEG image streams with page and image bounds preserved |
 | Secrets policy | No passwords, MFA seeds, private keys, session tokens or access keys stored |
 
 ---
@@ -335,7 +335,7 @@ This repository is public and contains academic evidence from a personal AWS lab
 
 ## Troubleshooting large PDF previews
 
-GitHub's inline PDF preview can fail on large files. The largest records are Skill 8 (~9.4 MiB), Skill 9 (~7.1 MiB), Practical 4 (~5.5 MiB), Skill 1 (~5.1 MiB), Practical 3 (~4.8 MiB), Practical 2 (~4.7 MiB) and Skill 2 (~4.2 MiB).
+GitHub's inline PDF preview can fail on large files. The largest records are Skill 8 (~7.0 MiB), Skill 9 (~6.0 MiB), Practical 4 (~5.5 MiB), Skill 1 (~5.1 MiB), Practical 3 (~4.8 MiB), Practical 2 (~4.7 MiB) and Skill 2 (~4.2 MiB).
 
 Use **Download raw file** in GitHub's PDF viewer, or download directly:
 
