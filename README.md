@@ -9,9 +9,9 @@
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Course-Cloud%20Infrastructure%20%26%20Services-0A66C2" alt="Course"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Program-B.Tech%20CSE-1F6FEB" alt="Program"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Trimester-5-2EA043" alt="Trimester"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-13-2EA043" alt="Records"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-160-2EA043" alt="Pages"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-208-2EA043" alt="Screenshots"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-14-2EA043" alt="Records"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-179-2EA043" alt="Pages"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-247-2EA043" alt="Screenshots"></a>
   <a href="#github-repository-dashboard"><img src="https://img.shields.io/badge/Branch-main-2EA043" alt="Branch"></a>
 </p>
 
@@ -26,9 +26,9 @@ This repository is the submission archive and GitHub-facing dashboard for four P
 
 | Metric | Value |
 | :--- | :--- |
-| Published records | **13** (4 Practical, 9 Skill) |
-| Total PDF pages | **160** |
-| Captioned screenshots | **208** |
+| Published records | **14** (5 Practical, 9 Skill) |
+| Total PDF pages | **179** |
+| Captioned screenshots | **247** |
 | Approximate repository size | **55.2 MiB** |
 | Default branch | `main` |
 | Documentation language | Markdown + PDF |
@@ -197,7 +197,7 @@ Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entr
 | 8 | SQS-triggered Lambda with Dead-Letter Queue | Lambda, SQS, CloudWatch, IAM | 12 | 16 | Repositioned gallery and existing captures | [Skill 8](Skill/Skill-8/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 9 | Lambda scheduled EC2 start/stop | IAM, Lambda, EventBridge, EC2 | 10 | 12 | Repositioned available gallery captures | [Skill 9](Skill/Skill-9/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
-**Totals:** 13 records · 160 pages · 208 captioned screenshots. The 12 records preceding Skill 9 account for 150 pages and 196 captions; Skill 9 adds 10 pages and 12 captions.
+**Totals:** 14 records · 179 pages · 247 captioned screenshots. The 13 records preceding Practical-6 account for 160 pages and 208 captions; Practical-6 adds 19 pages and 39 captions.
 
 ---
 
