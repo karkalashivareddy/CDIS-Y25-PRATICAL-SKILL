@@ -9,9 +9,9 @@
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Course-Cloud%20Infrastructure%20%26%20Services-0A66C2" alt="Course"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Program-B.Tech%20CSE-1F6FEB" alt="Program"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Trimester-5-2EA043" alt="Trimester"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-14-2EA043" alt="Records"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-179-2EA043" alt="Pages"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-247-2EA043" alt="Screenshots"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-15-2EA043" alt="Records"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-195-2EA043" alt="Pages"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-265-2EA043" alt="Screenshots"></a>
   <a href="#github-repository-dashboard"><img src="https://img.shields.io/badge/Branch-main-2EA043" alt="Branch"></a>
 </p>
 
@@ -26,10 +26,10 @@ This repository is the submission archive and GitHub-facing dashboard for four P
 
 | Metric | Value |
 | :--- | :--- |
-| Published records | **14** (5 Practical, 9 Skill) |
-| Total PDF pages | **179** |
-| Captioned screenshots | **247** |
-| Approximate repository size | **55.2 MiB** |
+| Published records | **15** (5 Practical, 9 Skill, 1 additional) |
+| Total PDF pages | **195** |
+| Captioned screenshots | **265** |
+| Approximate repository size | **61.5 MiB** |
 | Default branch | `main` |
 | Documentation language | Markdown + PDF |
 | Evidence standard | Real AWS console captures only; embedded in PDFs |
@@ -195,9 +195,10 @@ Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entr
 | 6 | AMI creation, cross-Region copy and Region verification | EC2, AMI/EBS | 12 | 14 | Captioned screenshots; caveat documented | [Skill 6](Skill/Skill-6/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 7 | S3 upload triggering Python Lambda with CloudWatch verification | S3, Lambda, CloudWatch Logs | 13 | 16 | Real gallery screenshots | [Skill 7](Skill/Skill-7/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 8 | SQS-triggered Lambda with Dead-Letter Queue | Lambda, SQS, CloudWatch, IAM | 12 | 16 | Repositioned gallery and existing captures | [Skill 8](Skill/Skill-8/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
-| 9 | Lambda scheduled EC2 start/stop | IAM, Lambda, EventBridge, EC2 | 10 | 12 | Repositioned available gallery captures | [Skill 9](Skill/Skill-9/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 9 | Two EC2 instances in public and private subnets of MyVPC, internet access for the public instance and EICE access to the private instance | VPC, EC2, Subnets, Internet Gateway, Route Tables, Security Groups, EC2 Instance Connect Endpoint | 16 | 18 | Real gallery screenshots captured 08 Dec 2026 | [Skill 9](Skill/Skill-9/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 9 (additional) | Earlier Lambda scheduled EC2 start/stop record | IAM, Lambda, EventBridge, EC2 | 10 | 12 | Existing gallery captures; some captions approximate | [Skill 9 additional](Skill/Skill-8-Additional/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
-**Totals:** 14 records · 179 pages · 247 captioned screenshots. The 13 records preceding Practical-6 account for 160 pages and 208 captions; Practical-6 adds 19 pages and 39 captions.
+**Totals:** 15 records · 195 pages · 265 captioned screenshots. The 14 records before the new Skill 9 account for 179 pages and 247 captions; the new Skill 9 adds 16 pages and 18 captions, and the earlier 10-page/12-caption Lambda record is retained as the additional record.
 
 ---
 
@@ -253,9 +254,13 @@ Created the general-purpose bucket `student-s3-lambda-upload-bucket` in `ap-sout
 
 Deployed the Python function `SQSProcessor` with runtime `Python 3.12`, configured `MainQueue` to use `DeadLetterQueue` with a maximum receive count of 3, and attached MainQueue as a Lambda trigger with batch size 1. The handler raises an intentional exception for message body `FAIL`; the record describes sending `HELLO` and `FAIL`, retries, and DLQ verification. Screenshot placements were updated using the available gallery and existing PDF captures. The gallery did not contain an SQS handler-code or Monitor-metrics screenshot, and some evidence captions still lack an exact matching capture.
 
-### Skill 9 — Lambda scheduled EC2 start/stop
+### Skill 9 — Public and private EC2 instances in MyVPC
 
-The record describes a Python 3.12 Lambda function named `S3ObjectStartStop`, the `LambdaEC2StartStop` IAM role, and Boto3 start/stop actions for EC2 instance `i-0abcdef1234567890`. It documents a `rate(5 minutes)` CloudWatch Events schedule and `start`/`stop` test events. Screenshot placements were updated using available gallery captures. The gallery did not include EventBridge rule, Lambda test-result or monitoring screenshots, so some figures use the closest available Lambda/EC2 captures and do not exactly match their captions.
+Created `MyVPC` with IPv4 CIDR `10.0.0.0/16`, `PublicSubnet` (`10.0.1.0/24`, auto-assign public IPv4 enabled) and `PrivateSubnet` (`10.0.2.0/24`, auto-assign disabled). Attached `MyIGW` (`igw-05eb1a14e8a6b0d42`) and created `PublicRT` (`rtb-0d1b8d0364d9da1b0`) with a `0.0.0.0/0` route to the Internet Gateway, plus `PrivateRT` (`rtb-0932077610a26ba2b`) with only the local route. Created `PublicSG` (`sg-0fa5f373b54506779`) with HTTP/SSH ingress and `PrivateSG` (`sg-0411e451acfecd795`) with SSH ingress limited to PublicSG. Launched `Public-EC2` (`i-0148dcac7ec2ae169`) in PublicSubnet with Apache user data and `Private-EC2` (`i-008deeb724fc855b1`) in PrivateSubnet with private IP `10.0.2.151` and no public IPv4 address. Created `EICE-SG` (`sg-07206b6ae288f74ab`) and endpoint `eice-0cdd6648debd06b54`, then connected to Private-EC2 as `ec2-user` and ran `hostname` and `whoami`. The 16-page record uses 18 captioned figures from the 08 December 2026 gallery; Steps 7-8 are documented in text because the gallery did not include the browser welcome-page or failed direct-access captures.
+
+### Skill 9 (additional) — Lambda scheduled EC2 start/stop
+
+Earlier record retained as an additional submission. It describes a Python 3.12 Lambda function named `S3ObjectStartStop`, the `LambdaEC2StartStop` IAM role, Boto3 start/stop actions for EC2 instance `i-0abcdef1234567890`, a `rate(5 minutes)` CloudWatch Events schedule and `start`/`stop` test events. The gallery did not include EventBridge rule, Lambda test-result or monitoring screenshots, so some figures use the closest available Lambda/EC2 captures and do not exactly match their captions. The PDF is unchanged and is stored under `Skill/Skill-8-Additional` as requested.
 
 ---
 
