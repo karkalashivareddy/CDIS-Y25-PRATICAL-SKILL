@@ -166,11 +166,11 @@ CDIS-Y25-PRATICAL-SKILL/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
 │   ├── Skill-9/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
-│   ├── Skill-10/
+│   ├── Skill_10/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
-│   ├── Skill-11/
+│   ├── Skill_11/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
-│   └── Skill-12/
+│   └── Skill_12/
 │       └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
 ├── .gitattributes                       # marks PDF/GIF assets as binary
 ├── .gitignore
@@ -213,9 +213,9 @@ Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entr
 | 8 | SQS-triggered Lambda with Dead-Letter Queue | Lambda, SQS, CloudWatch, IAM | 12 | 16 | Repositioned gallery and existing captures | [Skill 8](Skill/Skill-8/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 9 | Two EC2 instances in public and private subnets of MyVPC, internet access for the public instance and EICE access to the private instance | VPC, EC2, Subnets, Internet Gateway, Route Tables, Security Groups, EC2 Instance Connect Endpoint | 16 | 18 | Real gallery screenshots captured 08 Dec 2026 | [Skill 9](Skill/Skill-9/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 9 (additional) | Earlier Lambda scheduled EC2 start/stop record | IAM, Lambda, EventBridge, EC2 | 10 | 12 | Existing gallery captures; some captions approximate | [Skill 9 additional](Skill/Skill-8-Additional/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
-| 10 | Network ACL denying inbound SSH while the security group allows it | VPC, Network ACLs, Security Groups, Route Tables | 11 | 8 | Real gallery screenshots captured 22 Dec 2026 | [Skill 10](Skill/Skill-10/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
-| 11 | Private1 EC2 instance reached via a public bastion host with NAT gateway outbound access | EC2, Key Pairs, Security Groups, Private Subnets, NAT Gateway | 7 | 4 | Real gallery screenshots captured 22 Dec 2026 | [Skill 11](Skill/Skill-11/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
-| 12 | Replacing the NAT gateway with a NAT instance and comparing cost, availability and bandwidth | EC2, NAT Gateway, NAT Instance, Route Tables, Source/Destination Check | 9 | 5 | Real gallery screenshots captured 22 Dec 2026 | [Skill 12](Skill/Skill-12/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 10 | Network ACL denying inbound SSH while the security group allows it | VPC, Network ACLs, Security Groups, Route Tables | 11 | 8 | Real gallery screenshots captured 22 Dec 2026 | [Skill 10](Skill/Skill_10/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 11 | Private1 EC2 instance reached via a public bastion host with NAT gateway outbound access | EC2, Key Pairs, Security Groups, Private Subnets, NAT Gateway | 7 | 4 | Real gallery screenshots captured 22 Dec 2026 | [Skill 11](Skill/Skill_11/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 12 | Replacing the NAT gateway with a NAT instance and comparing cost, availability and bandwidth | EC2, NAT Gateway, NAT Instance, Route Tables, Source/Destination Check | 9 | 5 | Real gallery screenshots captured 22 Dec 2026 | [Skill 12](Skill/Skill_12/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
 **Totals:** 19 records · 229 pages · 282 captioned screenshots. The 13 earlier records account for 176 pages and 226 captions; Practicals 5–6 add 26 pages and 39 captions, and Skills 10–12 add 27 pages and 17 captions.
 
