@@ -9,14 +9,14 @@
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Course-Cloud%20Infrastructure%20%26%20Services-0A66C2" alt="Course"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Program-B.Tech%20CSE-1F6FEB" alt="Program"></a>
   <a href="https://github.com/karkalashivareddy/CDIS-Y25-PRATICAL-SKILL"><img src="https://img.shields.io/badge/Trimester-5-2EA043" alt="Trimester"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-15-2EA043" alt="Records"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-195-2EA043" alt="Pages"></a>
-  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-265-2EA043" alt="Screenshots"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Records-19-2EA043" alt="Records"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Pages-229-2EA043" alt="Pages"></a>
+  <a href="#experiment-matrix"><img src="https://img.shields.io/badge/Screenshots-282-2EA043" alt="Screenshots"></a>
   <a href="#github-repository-dashboard"><img src="https://img.shields.io/badge/Branch-main-2EA043" alt="Branch"></a>
 </p>
 
 **Verified, screenshot-backed AWS lab records for B.Tech Cloud Infrastructure and Services (25CS2206E).**<br>
-This repository is the submission archive and GitHub-facing dashboard for four Practical experiments and nine Skill experiments completed in Trimester 5. Every record is a self-contained PDF prepared in the prescribed institutional format, with an aim, theory, numbered procedure, result and captioned console evidence where screenshots were supplied.
+This repository is the submission archive and GitHub-facing dashboard for six Practical experiments and twelve Skill experiments (plus one additional Skill record) completed in Trimester 5. Every record is a self-contained PDF prepared in the prescribed institutional format, with an aim, theory, numbered procedure, result and captioned console evidence where screenshots were supplied.
 
 > **Repository note:** the directory name retains the original `PRATICAL` spelling so that existing clone URLs and submission links remain valid. The documentation uses the correct spelling, "Practical".
 
@@ -26,10 +26,10 @@ This repository is the submission archive and GitHub-facing dashboard for four P
 
 | Metric | Value |
 | :--- | :--- |
-| Published records | **15** (5 Practical, 9 Skill, 1 additional) |
-| Total PDF pages | **195** |
-| Captioned screenshots | **265** |
-| Approximate repository size | **61.5 MiB** |
+| Published records | **19** (6 Practical, 12 Skill, 1 additional) |
+| Total PDF pages | **229** |
+| Captioned screenshots | **282** |
+| Approximate repository size | **65.5 MiB** |
 | Default branch | `main` |
 | Documentation language | Markdown + PDF |
 | Evidence standard | Real AWS console captures only; embedded in PDFs |
@@ -83,7 +83,7 @@ Every PDF follows the same layout: institutional cover, `CDIS - Y25` running hea
 
 ## Learning outcomes
 
-Across the twelve records, the following AWS capabilities are demonstrated:
+Across the nineteen records, the following AWS capabilities are demonstrated:
 
 - **Identity and access:** IAM users, programmatic access, basic execution roles, role attachment and zero-spend billing alerts.
 - **Compute:** EC2 launch, Amazon Linux and Ubuntu instances, user data, key pairs, security groups, Instance Connect and instance state control.
@@ -91,6 +91,7 @@ Across the twelve records, the following AWS capabilities are demonstrated:
 - **Images and recovery:** custom AMI creation, launch from a custom AMI and cross-Region copy verification.
 - **Serverless:** Python Lambda functions, S3 `ObjectCreated` triggers, SQS event-source mapping and JSON test events; Lambda with DLQ configuration and CloudWatch Events scheduled start/stop.
 - **Monitoring:** CloudWatch Logs, log groups, log streams and invocation output verification.
+- **Networking:** VPC creation, public/private subnets, Internet Gateway and NAT Gateway configuration, route tables, security groups vs. network ACLs (deny priority and stateless return traffic), bastion-host SSH access, NAT instance replacement with source/destination check disabled, and cost/availability/bandwidth comparison.
 - **Automation:** AWS CLI v2 configuration, `describe-instances`, `stop-instances`, `start-instances`, `terminate-instances` and STS identity checks.
 - **Documentation discipline:** consistent page layout, captioned evidence, Region/resource verification and explicit caveats where evidence is incomplete.
 
@@ -138,7 +139,11 @@ CDIS-Y25-PRATICAL-SKILL/
 │   │   └── CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf
 │   ├── Practical-3/
 │   │   └── CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf
-│   └── Practical-4/
+│   ├── Practical-4/
+│   │   └── CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   ├── Practical-5/
+│   │   └── CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   └── Practical-6/
 │       └── CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf
 ├── Skill/
 │   ├── Skill-1/
@@ -157,7 +162,15 @@ CDIS-Y25-PRATICAL-SKILL/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
 │   ├── Skill-8/
 │   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
-│   └── Skill-9/
+│   ├── Skill-8-Additional/
+│   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   ├── Skill-9/
+│   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   ├── Skill-10/
+│   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   ├── Skill-11/
+│   │   └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
+│   └── Skill-12/
 │       └── CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf
 ├── .gitattributes                       # marks PDF/GIF assets as binary
 ├── .gitignore
@@ -180,8 +193,11 @@ Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entr
 | 2 | MFA, first Linux instance and S3 objects | IAM/MFA, EC2, Instance Connect, S3 | 17 | 25 | Captioned screenshots | [Practical 2](Practical/Practical-2/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 3 | Custom AMI and EC2 through the AWS CLI | EC2, AMI/EBS, CLI, STS, IAM | 18 | 25 | Console screenshots; CLI part documented in text | [Practical 3](Practical/Practical-3/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 4 | Python Lambda with SQS trigger | Lambda, SQS, CloudWatch Logs, IAM | 11 | 12 | Real console screenshots | [Practical 4](Practical/Practical-4/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 5 | VPC and Internet Gateway creation | VPC, Internet Gateway | 7 | 0² | Six numbered console outputs | [Practical 5](Practical/Practical-5/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 6 | VPC with public/private subnets, Internet Gateway and NAT Gateway | VPC, Subnets, IGW, NAT Gateway, Route Tables | 19 | 39 | Captioned screenshots | [Practical 6](Practical/Practical-6/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
-¹ Practical 1 has no numbered `Fig N:` captions; its single output image is embedded without a figure caption.
+¹ Practical 1 has no numbered `Fig N:` captions; its single output image is embedded without a figure caption.<br>
+² Practical 5 labels its six console outputs as a numbered list instead of `Fig N:` captions.
 
 ### Skills
 
@@ -197,8 +213,11 @@ Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entr
 | 8 | SQS-triggered Lambda with Dead-Letter Queue | Lambda, SQS, CloudWatch, IAM | 12 | 16 | Repositioned gallery and existing captures | [Skill 8](Skill/Skill-8/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 9 | Two EC2 instances in public and private subnets of MyVPC, internet access for the public instance and EICE access to the private instance | VPC, EC2, Subnets, Internet Gateway, Route Tables, Security Groups, EC2 Instance Connect Endpoint | 16 | 18 | Real gallery screenshots captured 08 Dec 2026 | [Skill 9](Skill/Skill-9/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 9 (additional) | Earlier Lambda scheduled EC2 start/stop record | IAM, Lambda, EventBridge, EC2 | 10 | 12 | Existing gallery captures; some captions approximate | [Skill 9 additional](Skill/Skill-8-Additional/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 10 | Network ACL denying inbound SSH while the security group allows it | VPC, Network ACLs, Security Groups, Route Tables | 11 | 8 | Real gallery screenshots captured 22 Dec 2026 | [Skill 10](Skill/Skill-10/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 11 | Private1 EC2 instance reached via a public bastion host with NAT gateway outbound access | EC2, Key Pairs, Security Groups, Private Subnets, NAT Gateway | 7 | 4 | Real gallery screenshots captured 22 Dec 2026 | [Skill 11](Skill/Skill-11/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 12 | Replacing the NAT gateway with a NAT instance and comparing cost, availability and bandwidth | EC2, NAT Gateway, NAT Instance, Route Tables, Source/Destination Check | 9 | 5 | Real gallery screenshots captured 22 Dec 2026 | [Skill 12](Skill/Skill-12/CDIS_Skill_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
-**Totals:** 15 records · 195 pages · 265 captioned screenshots. The 14 records before the new Skill 9 account for 179 pages and 247 captions; the new Skill 9 adds 16 pages and 18 captions, and the earlier 10-page/12-caption Lambda record is retained as the additional record.
+**Totals:** 19 records · 229 pages · 282 captioned screenshots. The 13 earlier records account for 176 pages and 226 captions; Practicals 5–6 add 26 pages and 39 captions, and Skills 10–12 add 27 pages and 17 captions.
 
 ---
 
@@ -221,6 +240,14 @@ Enabled passkey MFA for the root account using Google Password Manager on 12 Nov
 ### Practical 4 — Lambda with SQS trigger
 
 Created the `MyFirstPythonLambda` function with runtime `Python 3.12` and `x86_64` architecture, deployed `lambda_function.py`, and tested it with `MyFirstTestEvent`; the result records `Status: Succeeded`. Created the standard `Student-Lambda-Queue`, attached `AWSLambdaSQSQueueExecutionRole` to the execution role, added SQS as an active trigger with batch size 1, and updated the handler to print every message body. The 12 captioned figures use real AWS console captures covering Lambda creation, code editing, testing, trigger setup and queue details; the invocation and CloudWatch evidence are described in the result text rather than separately captioned.
+
+### Practical 5 — VPC and Internet Gateway
+
+Created a Virtual Private Cloud (VPC) and attached an Internet Gateway using the AWS Management Console. The seven-page record documents the prerequisites, services required and the two-step console procedure (Part A: create the VPC; Part B: create and attach the Internet Gateway). Its six console outputs are presented as a numbered list rather than `Fig N:` captions.
+
+### Practical 6 — VPC with public and private subnets, IGW and NAT Gateway
+
+Documented a VPC with a public subnet and two private subnets, an Internet Gateway, a NAT Gateway (`My-NAT-Gateway`) and public/private route tables. The 19-page PDF carries 39 `Fig N:` captioned screenshots. Note: the replacement figures are taken from the user's `MyVPC` (`10.0.0.0/16`) console session, while the Practical 6 text refers to `My-VPC` (`120.0.0.0/16`); the captions follow the executed screenshots.
 
 ### Skill 1 — IAM access key and billing alert
 
@@ -262,6 +289,18 @@ Created `MyVPC` with IPv4 CIDR `10.0.0.0/16`, `PublicSubnet` (`10.0.1.0/24`, aut
 
 Earlier record retained as an additional submission. It describes a Python 3.12 Lambda function named `S3ObjectStartStop`, the `LambdaEC2StartStop` IAM role, Boto3 start/stop actions for EC2 instance `i-0abcdef1234567890`, a `rate(5 minutes)` CloudWatch Events schedule and `start`/`stop` test events. The gallery did not include EventBridge rule, Lambda test-result or monitoring screenshots, so some figures use the closest available Lambda/EC2 captures and do not exactly match their captions. The PDF is unchanged and is stored under `Skill/Skill-8-Additional` as requested.
 
+### Skill 10 — Network ACL denying inbound SSH
+
+Created `Public-Deny-SSH-NACL` (`acl-0d0e18ffa80292f61`) in `MyVPC` with inbound rule 1 set to Custom TCP port 22 from `0.0.0.0/0` = Deny while `PublicSG` (`sg-0fa5f373b54506779`) continued to allow SSH from the internet. Configured stateless outbound rules, associated the NACL with the public subnet and explained why the lower-numbered subnet-level Deny drops SSH before the security group Allow is reached. The 11-page record has 8 captioned gallery figures from 22 December 2026; Fig 8 shows the Subnet associations tab before the association is saved.
+
+### Skill 11 — Bastion host and NAT gateway outbound access
+
+Launched an EC2 instance in `Private1` (`PrivateSubnet`, `10.0.2.0/24`) with no public IPv4 using the `Key` key pair and `Private1-SG` (`sg-0a5a57e2ecf0d7cf7`, SSH sourced from `Bastion-SG`). Connected through the bastion host in the public subnet and ran `sudo yum update` to prove outbound internet access through the NAT gateway via `PrivateRT` (`rtb-0932077610a26ba2b`). The 7-page record has 4 captioned gallery figures from 22 December 2026; the SSH hops and `sudo yum update` terminal output are documented in text because the gallery contained no terminal capture.
+
+### Skill 12 — NAT instance replacement and comparison
+
+Reviewed the managed NAT gateway (`Lab-NAT-GW`, `nat-0c89326fe00784beb`), launched a NAT instance in the public subnet with source/destination check disabled and IP forwarding/MASQUERADE configured, and repointed `PrivateRT`'s `0.0.0.0/0` route to the NAT instance. The result compares cost (hourly + per-GB NAT gateway vs. EC2 instance pricing), availability (AWS-managed AZ redundancy vs. single-instance failover) and bandwidth (auto-scaling up to 45 Gbps vs. instance-type network limits). The 9-page record has 5 captioned gallery figures from 22 December 2026 showing the NAT gateway configuration, instance launch and route table views.
+
 ---
 
 ## Evidence and verification policy
@@ -290,7 +329,7 @@ python -m pip install pymupdf
 python -c "import pathlib,re,pymupdf; fs=sorted([*pathlib.Path('.').glob('Practical/*/*.pdf'),*pathlib.Path('.').glob('Skill/*/*.pdf')]); rows=[(str(p),len(d:=pymupdf.open(p)),sum(len(re.findall(r'(?im)^\s*fig(?:ure)?\.?\s*\d+',q.get_text())) for q in d)) for p in fs]; [print(*r) for r in rows]; print('TOTAL',len(rows),sum(r[1] for r in rows),sum(r[2] for r in rows))"
 ```
 
-Expected total after this update: `TOTAL 13 160 208`.
+Expected total after this update: `TOTAL 19 229 282`.
 
 Scan tracked text for credential-shaped strings:
 
@@ -322,7 +361,12 @@ These notes are documented rather than hidden, so the archive remains honest abo
 - **Skill 2:** the first `systemctl enable nginx` attempt failed because the unit did not exist; the retry succeeded through the SysV script.
 - **Practical 2:** the second bucket used for the global-name check had Block Public Access unchecked during that temporary test and was left empty.
 - **Skill 8:** The Lambda code raises an intentional exception when the message body is `FAIL`; after 3 retries configured for MainQueue the message is moved to DeadLetterQueue. The 16 figure captions span pages 5–12. The available gallery lacks the SQS handler-code and Monitor-metrics captures, and some screenshots do not exactly match their captions. In the procedure, Step 7 is clipped at the end of page 3 and page 4 starts at Step 8.
-- **Skill 9:** The record describes an EC2 start/stop Lambda and scheduled rule. Available screenshots support the console home, EC2 dashboard, IAM, Lambda creation and code figures; matching EventBridge rule, test-result and monitoring captures were not available, so those figures are not fully evidenced by their screenshots. Procedure numbering also skips items 1–5 under Step 4 and repeats item 5 in Step 5.
+- **Skill 9 (additional):** The `Skill/Skill-8-Additional` record describes an EC2 start/stop Lambda and scheduled rule. Available screenshots support the console home, EC2 dashboard, IAM, Lambda creation and code figures; matching EventBridge rule, test-result and monitoring captures were not available, so those figures are not fully evidenced by their screenshots. Procedure numbering also skips items 1–5 under Step 4 and repeats item 5 in Step 5.
+- **Practical 5:** The six console outputs are listed as numbered steps, not `Fig N:` captions.
+- **Practical 6:** The inserted captioned screenshots come from the `MyVPC` (`10.0.0.0/16`) console session, while the surrounding procedure text refers to `My-VPC` (`120.0.0.0/16`); the PDF has not been rewritten to reconcile the naming/CIDR difference.
+- **Skill 10:** Fig 8 (`115323.png`) shows the `Subnet associations` tab before the association is saved.
+- **Skill 11:** The 22 December gallery contained no SSH terminal or `sudo yum update` output capture; the two-hop connection and package update are documented in the procedure and result text with supporting key-pair, security-group and launch screenshots.
+- **Skill 12:** The console captures document the existing NAT gateway, NAT instance launch and route table views; the OS-level `source/destination check` toggle and `iptables` forwarding commands are described in text rather than shown in a dedicated screenshot.
 
 ---
 
@@ -340,7 +384,7 @@ This repository is public and contains academic evidence from a personal AWS lab
 
 ## Troubleshooting large PDF previews
 
-GitHub's inline PDF preview can fail on large files. The largest records are Skill 8 (~7.0 MiB), Skill 9 (~6.0 MiB), Practical 4 (~5.5 MiB), Skill 1 (~5.1 MiB), Practical 3 (~4.8 MiB), Practical 2 (~4.7 MiB) and Skill 2 (~4.2 MiB).
+GitHub's inline PDF preview can fail on large files. The largest records are Skill 7 (~7.7 MiB), Skill 8 (~7.0 MiB), Skill 9 additional (~6.0 MiB), Practical 4 (~5.5 MiB), Skill 9 (~5.4 MiB), Skill 1 (~5.1 MiB), Practical 3 (~4.8 MiB), Practical 2 (~4.7 MiB) and Skill 2 (~4.2 MiB).
 
 Use **Download raw file** in GitHub's PDF viewer, or download directly:
 
