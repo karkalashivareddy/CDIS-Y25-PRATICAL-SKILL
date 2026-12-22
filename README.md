@@ -34,7 +34,7 @@ This repository is the submission archive and GitHub-facing dashboard for six Pr
 | Documentation language | Markdown + PDF |
 | Evidence standard | Real AWS console captures only; embedded in PDFs |
 | Identity consistency | `KARKALA SHIVA REDDY` / `2520030105` on every cover |
-| Verification status | PDFs parse cleanly; Skill 8/9 screenshots use browser-compatible JPEG image streams with page and image bounds preserved |
+| Verification status | PDFs parse cleanly; Skills 8–9 and 10–12 use browser-compatible JPEG image streams with no alpha/SMask so every figure renders in GitHub's PDF viewer |
 | Secrets policy | No passwords, MFA seeds, private keys, session tokens or access keys stored |
 
 ---
@@ -299,7 +299,7 @@ Launched an EC2 instance in `Private1` (`PrivateSubnet`, `10.0.2.0/24`) with no 
 
 ### Skill 12 — NAT instance replacement and comparison
 
-Reviewed the managed NAT gateway (`Lab-NAT-GW`, `nat-0c89326fe00784beb`), launched a NAT instance in the public subnet with source/destination check disabled and IP forwarding/MASQUERADE configured, and repointed `PrivateRT`'s `0.0.0.0/0` route to the NAT instance. The result compares cost (hourly + per-GB NAT gateway vs. EC2 instance pricing), availability (AWS-managed AZ redundancy vs. single-instance failover) and bandwidth (auto-scaling up to 45 Gbps vs. instance-type network limits). The 9-page record has 5 captioned gallery figures from 22 December 2026 showing the NAT gateway configuration, instance launch and route table views.
+Reviewed the managed NAT gateway (`Lab-NAT-GW`, `nat-0c89326fe00784beb`), launched an EC2 instance for the NAT replacement with source/destination check disabled and IP forwarding/MASQUERADE configured, and repointed `PrivateRT`'s `0.0.0.0/0` route to the NAT instance. The result compares cost (hourly + per-GB NAT gateway vs. EC2 instance pricing), availability (AWS-managed AZ redundancy vs. single-instance failover) and bandwidth (auto-scaling up to 45 Gbps vs. instance-type network limits). The 9-page record has 5 captioned gallery figures from 22 December 2026 in execution order: NAT gateway configuration, EC2 launch form, launch success, route editing and `PrivateRT` details.
 
 ---
 
@@ -366,7 +366,7 @@ These notes are documented rather than hidden, so the archive remains honest abo
 - **Practical 6:** The inserted captioned screenshots come from the `MyVPC` (`10.0.0.0/16`) console session, while the surrounding procedure text refers to `My-VPC` (`120.0.0.0/16`); the PDF has not been rewritten to reconcile the naming/CIDR difference.
 - **Skill 10:** Fig 8 (`115323.png`) shows the `Subnet associations` tab before the association is saved.
 - **Skill 11:** The 22 December gallery contained no SSH terminal or `sudo yum update` output capture; the two-hop connection and package update are documented in the procedure and result text with supporting key-pair, security-group and launch screenshots.
-- **Skill 12:** The console captures document the existing NAT gateway, NAT instance launch and route table views; the OS-level `source/destination check` toggle and `iptables` forwarding commands are described in text rather than shown in a dedicated screenshot.
+- **Skill 12:** Fig 2 (`174447.png`) is the EC2 launch form with `MyVPC` / `PrivateSubnet` selected and Auto-assign public IP disabled, while a working NAT instance requires a public subnet and an Elastic IP; the text calls out this requirement. The `source/destination check` toggle and `iptables` forwarding commands are described in text rather than shown in dedicated screenshots.
 
 ---
 
