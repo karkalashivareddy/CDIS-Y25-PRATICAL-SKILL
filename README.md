@@ -26,7 +26,7 @@ This repository is the submission archive and GitHub-facing dashboard for six Pr
 
 | Metric | Value |
 | :--- | :--- |
-| Published records | **19** (6 Practical, 12 Skill, 1 additional) |
+| Published records | **20** (7 Practical, 12 Skill, 1 additional) |
 | Total PDF pages | **229** |
 | Captioned screenshots | **282** |
 | Approximate repository size | **65.5 MiB** |
@@ -195,6 +195,7 @@ Counts are measured from the final PDFs. "Figures" means captioned `Fig N:` entr
 | 4 | Python Lambda with SQS trigger | Lambda, SQS, CloudWatch Logs, IAM | 11 | 12 | Real console screenshots | [Practical 4](Practical/Practical-4/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 5 | VPC and Internet Gateway creation | VPC, Internet Gateway | 7 | 0² | Six numbered console outputs | [Practical 5](Practical/Practical-5/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 | 6 | VPC with public/private subnets, Internet Gateway and NAT Gateway | VPC, Subnets, IGW, NAT Gateway, Route Tables | 19 | 39 | Captioned screenshots | [Practical 6](Practical/Practical-6/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
+| 7 | Creating, Attaching and Resizing an Amazon EBS Volume | EC2, EBS Volume, Linux | 7 | 8 | Real gallery screenshots captured 24 Dec 2026 | [Practical 7](Practical/Practical-7/CDIS_Lab_Record_2520030105_Karkala_Shiva_Reddy.pdf) |
 
 ¹ Practical 1 has no numbered `Fig N:` captions; its single output image is embedded without a figure caption.<br>
 ² Practical 5 labels its six console outputs as a numbered list instead of `Fig N:` captions.
